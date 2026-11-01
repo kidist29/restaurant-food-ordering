@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /ajax/
+Disallow: /config/
+Disallow: /database/
+Disallow: /logs/
+Allow: /

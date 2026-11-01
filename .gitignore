@@ -1,0 +1,11 @@
+# Logs
+/logs/*.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local env overrides (if you split config out later)
+.env

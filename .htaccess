@@ -1,0 +1,29 @@
+# =========================================================
+# Golden Fork — root .htaccess
+# Security headers + folder protection for Apache (XAMPP).
+# =========================================================
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    # Adjust/remove if you later load assets from other domains.
+    Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com;"
+</IfModule>
+
+# Never serve the SQL dump or config folder directly.
+<FilesMatch "\.(sql|sqlite|env)$">
+    Require all denied
+</FilesMatch>
+
+# Block direct access to the /database and /logs folders.
+RewriteEngine On
+RewriteRule ^database/ - [F,L]
+RewriteRule ^logs/ - [F,L]
+
+# Disable directory listing.
+Options -Indexes
+
+# Friendly 404 page.
+ErrorDocument 404 /restaurant-food-ordering/404.php
