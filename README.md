@@ -222,13 +222,17 @@ All configuration lives in `config/config.php` and `config/database.php`
 
 ## Admin & Chef Login Instructions
 
-1. Go to `/admin/login.php` (staff of every role use this page)
-2. Sign in with (username or email):
+## Admin & Chef Login Instructions
 
-   | Role | Username | Email | Password |
-   |---|---|---|---|
-   | Admin | `admin` | `admin@goldenfork.com` | `Admin@123` |
-   | Chef | `chef` | `chef@goldenfork.com` | `Chef@123` |
+1. Go to `/admin/login.php` (staff of every role use this page).
+2. Sign in using your authorized staff credentials.
+
+| **Role** | **Username** | **Email** | **Password** |
+| -------- | ------------ | ------- | -------- |
+| Admin | `Hidden` | `Hidden` | `********` |
+| Chef | `Hidden` | `Hidden` | `********` |
+
+> For security reasons, staff login credentials are not displayed publicly.
 
    A chef is taken to the kitchen page and cannot open any other admin
    page (enforced server-side).
