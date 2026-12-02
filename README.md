@@ -1,3 +1,4 @@
+
 # 🍽️ Golden Fork — Restaurant & Food Ordering System
 
 A complete, production-style restaurant ordering platform: a customer-facing
@@ -12,7 +13,7 @@ localhost and to be genuinely portfolio- and internship-demo-ready.
 ![PDO](https://img.shields.io/badge/DB%20Access-PDO%20%2B%20Prepared%20Statements-informational)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
----
+
 
 ## Table of Contents
 
@@ -33,7 +34,7 @@ localhost and to be genuinely portfolio- and internship-demo-ready.
 15. [Preparing This for a GitHub Portfolio](#preparing-this-for-a-github-portfolio)
 16. [License](#license)
 
----
+
 
 ## Overview
 
@@ -389,3 +390,7 @@ Every change goes through `transition_order_status()` in
 delivery and restores stock on cancel.
 
 Install/testing steps in Amharic: `INSTALL_AM.md`.
+
+# restaurant-food-ordering
+Restaurant and food ordering management system
+>>>>>>> 65e72c3949af7683dc303e90bf4d91c126edebc2
