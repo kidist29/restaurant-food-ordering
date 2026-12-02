@@ -393,4 +393,4 @@ Install/testing steps in Amharic: `INSTALL_AM.md`.
 
 # restaurant-food-ordering
 Restaurant and food ordering management system
->>>>>>> 65e72c3949af7683dc303e90bf4d91c126edebc2
+ 65e72c3949af7683dc303e90bf4d91c126edebc2
